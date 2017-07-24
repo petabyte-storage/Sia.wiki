@@ -17,7 +17,7 @@ Our starting assumption is with a given existing block (B) and some arbitrary nu
 8. Current Time - 64 bit number for Sia (32 time_t - seconds since epoch, left shifted 32 bits)
 9. Clean Jobs. If true, miners should abort their current work and immediately use the new job. If false, they can still use the current job, but should move to the new one after exhausting the current nonce range.
 
-Separate discussion of bullets 3,4 and 5 are on this page.(not created yet)
+Separate discussion of bullets 3,4 and 5 are on this [page](https://github.com/petabyte-storage/Sia/wiki/Coinbase-creation).
 
 (C2) other clients can connect and go through the same process.  Eventually, especially with low enough pool difficulty, some client submits a share.
 
