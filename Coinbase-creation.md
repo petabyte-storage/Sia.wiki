@@ -1,4 +1,4 @@
-In trying to understand the coinbase transaction, we have to recall that in bitcoin, the coinbase transaction is the transaction used to may the miner.  In Sia, the coinbase transaction is an artibrary transaction used for compatibility and support of high volume miners.  The miners are paid through a special transaction type specifier called MinerPayout.
+In trying to understand the coinbase transaction, we have to recall that in bitcoin, the coinbase transaction is the transaction used to pay the miner.  In Sia, the coinbase transaction is an artibrary transaction used for compatibility and support of high volume miners.  The miners are paid through a special transaction type specifier called MinerPayout.
 
 The coinbase arbitrary transaction data consists of concatenating coinb1, extranonce1, entranonce2, and coinb2.
 1. Coinb1 - (xxx btyes)this is an arbitrary string of values, potentially unique to the pool
