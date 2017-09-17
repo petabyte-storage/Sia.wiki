@@ -70,15 +70,16 @@ We will look at more siac commands once we have a client or two connected.
 
 ### Client connections
 At the present time, I have been testing this pool with [ccminer](https://github.com/KlausT/ccminer) and [marlin](https://github.com/SiaMining/marlin).
-Note my pool host ip address is 192.168.0.24, you can change that to where ever you are running your pool.
+Note my pool host ip address is 67.207.162.195, you can change that to where ever you are running your pool.
+You should also change the `-u` to one of your own sia wallet addresses.
 
 For ccminer, I start it like this:
 ```
-./ccminer -asia -o stratum+tcp://192.168.0.24:3333 -u 49e0a54a9b2f6893aacc81b34c5575bac6ab2ec0c48973724c9c71d7c8e97894a7c878032bdc.venus
+./ccminer -asia -o stratum+tcp://67.207.162.195:3333 -u 49e0a54a9b2f6893aacc81b34c5575bac6ab2ec0c48973724c9c71d7c8e97894a7c878032bdc.venus
 ```
 For marlin, I start it like this:
 ```
-./marlin -H 192.168.0.24:3333 -v -u ac3759ebc6651b7cf3922cc12e1b41c0f07d3a7b92ace0c60b926bf7248b48ea54545ecefddd.`hostname`
+./marlin -H 67.207.162.195:3333 -v -u ac3759ebc6651b7cf3922cc12e1b41c0f07d3a7b92ace0c60b926bf7248b48ea54545ecefddd.`hostname`
 ```
 Note in both cases, the username is a valid wallet address (yes, we check that it is valid) followed by a worker name (your choice of name - you can see for marlin I use the hostname of my miner)
 
